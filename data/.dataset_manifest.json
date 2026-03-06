@@ -1,0 +1,30 @@
+{
+  "index_name": "rough",
+  "namespace": "dataset_docs",
+  "ingestion_schema_version": 2,
+  "fingerprint": "c2999581a8a51b08409f26058c0c3b4fbd75f30ff3abe987dd846c5d248a29dc",
+  "file_signatures": {
+    "aa_dataset-tickets-multi-lang-5-2-50-version.csv": "88e1706f94021540530be35cf3bad5b91417b001090b4a731f16af2a19855e02",
+    "customer_support_tickets.csv": "31cf74b4bb7a0880a8a910fb6ef3193235b68cabc36aa0f520158a8f88bdd7ce",
+    "data_sarees.csv": "50e22a04bbe59d24b3ec2f185e4764e2f643dc6e9661e0c9fb6defc8ebc86ac0",
+    "data_shirts.csv": "815947c4b6a854442991bc64870efcd61bd7fb2e40ec518811b729741bb5d02d",
+    "data_watches.csv": "9b5a121b93427534868c5af776fc9c0296827259b2ebe22d56dfccbe531da4da",
+    "dataset-tickets-german_normalized.csv": "4135ef2f1b2646d3b2f0ecab46cada17ebcecd349c010d4b983b42278833b9f1",
+    "dataset-tickets-german_normalized_50_5_2.csv": "b2fc22a8f061eda2c244377b660bb12b5248224182d56be3b666eab5572e6984",
+    "dataset-tickets-multi-lang-4-20k.csv": "34c7c384b2eca132448bbee6e54c35dbdf85e2af1ae79197d97c323ac13ecaa7",
+    "dataset-tickets-multi-lang3-4k.csv": "d8facb4751067764c64384fae4ee56593f727920b6a153657b5841a9411742a7"
+  },
+  "dataset_files": [
+    "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+    "customer_support_tickets.csv",
+    "data_sarees.csv",
+    "data_shirts.csv",
+    "data_watches.csv",
+    "dataset-tickets-german_normalized.csv",
+    "dataset-tickets-german_normalized_50_5_2.csv",
+    "dataset-tickets-multi-lang-4-20k.csv",
+    "dataset-tickets-multi-lang3-4k.csv"
+  ],
+  "document_count": 6000,
+  "updated_at": "2026-03-06T04:09:07.428439"
+}
